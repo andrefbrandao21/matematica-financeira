@@ -404,6 +404,8 @@
       <li><a href="materiais/Aula-02-Juros-Simples-2-Descontos-Simples.pdf">Slides — Juros Simples II e Descontos Simples</a><span>taxas, médias, desconto comercial e racional</span></li>
       <li><a href="materiais/Revisao-Unidade-I.pdf">Revisão com exercícios resolvidos</a><span>mapa da unidade, erros comuns, 9 questões</span></li>
       <li><a href="materiais/Aula-04-Juros-Compostos-Taxas-Equivalencia.pdf">Slides — Fundamentos de PG, Juros Compostos e Logaritmo</a><span>progressão geométrica, montante composto, valor presente, logaritmo para achar prazo e taxa</span></li>
+      <li><a href="materiais/Aula-05-Sistemas-Amortizacao-SAC.pdf">Slides — Sistemas de Amortização I: SAC</a><span>amortização constante, tabela completa, totais pagos</span></li>
+      <li><a href="materiais/Aula-06-Sistemas-Amortizacao-Price.pdf">Slides — Sistemas de Amortização II: Tabela Price</a><span>prestação constante, tabela completa, comparação SAC x Price</span></li>
     </ul>
 
     <h2 id="formulas">Resumo de fórmulas</h2>
@@ -503,6 +505,7 @@
         <select id="sim-tema">
           <option value="juros-simples" selected>Juros Simples</option>
           <option value="juros-compostos">Juros Compostos</option>
+          <option value="amortizacao">Sistemas de Amortização (SAC e Price)</option>
         </select>
       </div>
       <div class="field">
@@ -776,10 +779,12 @@
 
 <script src="js/simulados-juros-simples.js"></script>
 <script src="js/simulados-juros-compostos.js"></script>
+<script src="js/simulados-amortizacao.js"></script>
 <script>
   var BANCOS_SIMULADO = {
     "juros-simples": QUESTOES_JUROS_SIMPLES,
-    "juros-compostos": QUESTOES_JUROS_COMPOSTOS
+    "juros-compostos": QUESTOES_JUROS_COMPOSTOS,
+    "amortizacao": QUESTOES_AMORTIZACAO
   };
 
   function sortearQuestoes(banco, qtd) {
