@@ -507,6 +507,7 @@
           <option value="juros-simples" selected>Juros Simples</option>
           <option value="juros-compostos">Juros Compostos</option>
           <option value="amortizacao">Sistemas de Amortização (SAC e Price)</option>
+          <option value="desafios">Desafios — nível difícil (Juros Compostos, SAC e Price)</option>
         </select>
       </div>
       <div class="field">
@@ -781,11 +782,13 @@
 <script src="js/simulados-juros-simples.js"></script>
 <script src="js/simulados-juros-compostos.js"></script>
 <script src="js/simulados-amortizacao.js"></script>
+<script src="js/simulados-desafios.js"></script>
 <script>
   var BANCOS_SIMULADO = {
     "juros-simples": QUESTOES_JUROS_SIMPLES,
     "juros-compostos": QUESTOES_JUROS_COMPOSTOS,
-    "amortizacao": QUESTOES_AMORTIZACAO
+    "amortizacao": QUESTOES_AMORTIZACAO,
+    "desafios": QUESTOES_DESAFIOS
   };
 
   function sortearQuestoes(banco, qtd) {
