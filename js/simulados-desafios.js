@@ -134,5 +134,89 @@ var QUESTOES_DESAFIOS = [
       "Juros nas 6 primeiras = 6·P − (SD₀ − SD₆)."
     ],
     resposta: "≈ R$ 1.455,35",
-    resolucao: "P = 15000 × 0,02(1,02)¹² / [(1,02)¹² − 1] ≈ 1.418,39. SD₆ = 1.418,39 × [1 − (1,02)^(−6)]/0,02 ≈ 7.945,01. Amortizado = 15.000 − 7.945,01 = 7.054,99. Juros = 6 × 1.418,39 − 7.054,99 ≈ 1.455,35 (pela tabela, somando mês a mês, dá ≈ 1.455,41 — a diferença é arredondamento). Repare: mais da metade dos juros de todo o contrato sai nas primeiras parcelas." }
+    resolucao: "P = 15000 × 0,02(1,02)¹² / [(1,02)¹² − 1] ≈ 1.418,39. SD₆ = 1.418,39 × [1 − (1,02)^(−6)]/0,02 ≈ 7.945,01. Amortizado = 15.000 − 7.945,01 = 7.054,99. Juros = 6 × 1.418,39 − 7.054,99 ≈ 1.455,35 (pela tabela, somando mês a mês, dá ≈ 1.455,41 — a diferença é arredondamento). Repare: mais da metade dos juros de todo o contrato sai nas primeiras parcelas." },
+
+  // --- Fechadas (lote 2) ---
+  { enunciado: "Um fundo divulga rentabilidade efetiva de 42,58% ao ano, em juros compostos. A taxa <strong>mensal equivalente</strong> é de aproximadamente:<br>" +
+      "(A) 3,55% a.m. &nbsp; (B) 2,50% a.m. &nbsp; (C) 4,26% a.m. &nbsp; (D) 3,00% a.m. &nbsp; (E) 1,50% a.m.",
+    dicas: [
+      "Você conhece a taxa anual e quer a mensal: (1 + i)¹² = 1,4258.",
+      "A incógnita está na base e o expoente é conhecido: raiz. i = (1,4258)^(1/12) − 1."
+    ],
+    resposta: "(D) 3,00% a.m.",
+    resolucao: "(1 + i)¹² = 1,4258 ⇒ i = 1,4258^(1/12) − 1 ≈ 0,0300 = 3% a.m. (A) divide 42,58% por 12, o que só valeria no regime simples." },
+
+  { enunciado: "Um capital aplicado a 1,8% a.m., em juros compostos, <strong>quadruplica</strong> de valor em aproximadamente:<br>" +
+      "(A) 38,9 meses &nbsp; (B) 77,7 meses &nbsp; (C) 166,7 meses &nbsp; (D) 222,2 meses &nbsp; (E) 72,0 meses",
+    dicas: [
+      "Quadruplicar significa M = 4C. O C cancela: (1,018)ⁿ = 4.",
+      "A incógnita está no expoente: logaritmo. n = log 4 / log 1,018."
+    ],
+    resposta: "(B) 77,7 meses",
+    resolucao: "(1,018)ⁿ = 4 ⇒ n = log 4 / log 1,018 ≈ 0,60206 / 0,0077478 ≈ 77,7 meses. (A) é o tempo para dobrar; (C) usa juros simples (juros de 3C = 3/0,018); (D) divide 4 por 0,018." },
+
+  { enunciado: "Um financiamento de R$ 40.000, pelo <strong>SAC</strong>, a 2% a.m., gerou R$ 12.400 de <strong>juros no total</strong>. Em quantas prestações mensais ele foi pago?<br>" +
+      "(A) 31 &nbsp; (B) 40 &nbsp; (C) 30 &nbsp; (D) 15 &nbsp; (E) 62",
+    dicas: [
+      "No SAC os juros formam uma PA de J₁ = SD₀·i até Jₙ = A·i, com A = SD₀/n.",
+      "Total = n·(SD₀·i + SD₀·i/n)/2 = SD₀·i·(n + 1)/2. Com os dados: 800·(n + 1)/2 = 12.400."
+    ],
+    resposta: "(C) 30",
+    resolucao: "Total = SD₀·i·(n + 1)/2 = 40.000 × 0,02 × (n + 1)/2 = 400(n + 1) = 12.400 ⇒ n + 1 = 31 ⇒ n = 30. Conferência: A = 1.333,33; J₃₀ = 26,67; 30 × (800 + 26,67)/2 = 12.400. (A) esquece de subtrair 1; (E) esquece de dividir por 2." },
+
+  { enunciado: "Uma pessoa deve R$ 20.000, a 2% a.m., e só consegue pagar R$ 1.000 por mês. Pela <strong>Tabela Price</strong>, quantas prestações serão necessárias para quitar a dívida?<br>" +
+      "(A) 20 &nbsp; (B) 50 &nbsp; (C) 24 &nbsp; (D) 26 (25 cheias e uma última menor) &nbsp; (E) Nunca, pois os juros superam a prestação",
+    dicas: [
+      "A dívida é o valor presente das n prestações: 20000 = 1000·[1 − (1,02)^(−n)]/0,02.",
+      "Isole a potência: 1 − (1,02)^(−n) = 0,4 ⇒ (1,02)^(−n) = 0,6.",
+      "A incógnita está no expoente: −n·log 1,02 = log 0,6."
+    ],
+    resposta: "(D) 26 (25 cheias e uma última menor)",
+    resolucao: "(1,02)^(−n) = 1 − 20000 × 0,02/1000 = 0,6 ⇒ n = −log 0,6 / log 1,02 ≈ 25,8. Como não existe 0,8 de prestação, são 25 prestações de R$ 1.000 e uma 26ª menor. (A) ignora os juros; (E) seria verdade só se a prestação fosse menor que os juros do 1º mês (400), o que não ocorre." },
+
+  // --- Abertas (lote 2): uma única pergunta, resolvida em várias etapas ---
+  { enunciado: "Quanto uma pessoa precisa aplicar <strong>hoje</strong>, a 2% a.m. em juros compostos, para conseguir resgatar R$ 5.000 daqui a 6 meses e mais R$ 8.000 daqui a 12 meses (zerando a aplicação)?",
+    dicas: [
+      "Cada resgate tem o seu próprio valor presente; o valor a aplicar é a soma deles.",
+      "VP₁ = 5000/(1,02)⁶ e VP₂ = 8000/(1,02)¹².",
+      "Cuidado: descontar os R$ 13.000 inteiros por 12 meses subestima o valor, porque os R$ 5.000 saem antes."
+    ],
+    resposta: "≈ R$ 10.747,80",
+    resolucao: "VP₁ = 5000/1,12616 ≈ 4.439,86; VP₂ = 8000/1,26824 ≈ 6.307,95. Total ≈ 10.747,80. Conferência: 10.747,80 × (1,02)⁶ ≈ 12.103,77; resgatando 5.000 sobram 7.103,77, que em mais 6 meses viram ≈ 8.000." },
+
+  { enunciado: "Uma aplicação começou com R$ 8.000, a 1,5% a.m. em juros compostos. Após 6 meses, o investidor <strong>depositou</strong> mais R$ 3.000 na mesma aplicação. Qual o saldo ao fim de 12 meses, contados desde o início?",
+    dicas: [
+      "Trate em etapas: primeiro o montante dos 8.000 em 6 meses.",
+      "Some o depósito: esse total vira o capital da 2ª etapa, que rende por mais 6 meses.",
+      "Atalho equivalente: 8000·(1,015)¹² + 3000·(1,015)⁶ — cada valor rende pelo tempo em que ficou aplicado."
+    ],
+    resposta: "≈ R$ 12.845,28",
+    resolucao: "M₆ = 8000 × (1,015)⁶ ≈ 8.747,55; com o depósito: 11.747,55. Após mais 6 meses: 11.747,55 × (1,015)⁶ ≈ 12.845,28. Errar dando 12 meses de rendimento aos 3.000 resulta em ≈ 13.151,80." },
+
+  { enunciado: "Em um financiamento de R$ 45.000, pelo <strong>SAC</strong>, em 36 prestações mensais a 1,5% a.m., quanto foi pago de <strong>juros</strong> nas <strong>12 primeiras prestações</strong>?",
+    dicas: [
+      "A = 45000/36 = 1.250. Os juros formam uma PA decrescente; aqui você só quer os 12 primeiros termos.",
+      "J₁ = 45000 × 0,015. Para J₁₂, use o saldo depois de 11 amortizações: SD₁₁ = 45000 − 11·1250.",
+      "Soma dos 12 primeiros termos: 12·(J₁ + J₁₂)/2."
+    ],
+    resposta: "R$ 6.862,50",
+    resolucao: "J₁ = 675; SD₁₁ = 45.000 − 13.750 = 31.250 ⇒ J₁₂ = 468,75. Soma = 12 × (675 + 468,75)/2 = 6.862,50. Repare que isso é mais da metade de todos os juros do contrato (36 × (675 + 18,75)/2 = 12.487,50)." },
+
+  { enunciado: "Um financiamento de R$ 25.000 é feito pela <strong>Tabela Price</strong>, a 2,5% a.m., em 48 prestações mensais. A partir de qual parcela a <strong>amortização</strong> passa a ser <strong>maior que os juros</strong>?",
+    dicas: [
+      "Calcule a prestação P. A amortização supera os juros quando A_k > P/2.",
+      "As amortizações formam uma PG: A_k = A₁·(1,025)^(k−1), com A₁ = P − 25000 × 0,025.",
+      "Resolva A₁·(1,025)^(k−1) > P/2 com logaritmo e arredonde k para cima. Confira a parcela anterior."
+    ],
+    resposta: "A partir da 21ª parcela",
+    resolucao: "P = 25000 × 0,025(1,025)⁴⁸ / [(1,025)⁴⁸ − 1] ≈ 900,15; A₁ = 900,15 − 625 = 275,15. (1,025)^(k−1) > 450,07/275,15 ≈ 1,6357 ⇒ k − 1 > log 1,6357 / log 1,025 ≈ 19,93 ⇒ k = 21. Conferência: na 20ª, A ≈ 439,87 < J ≈ 460,28; na 21ª, A ≈ 450,87 > J ≈ 449,28." },
+
+  { enunciado: "Um financiamento de R$ 40.000, a 2% a.m., em 24 meses, pode ser feito pelo SAC ou pela Tabela Price. Quanto se paga de <strong>juros a mais</strong> escolhendo o Price?",
+    dicas: [
+      "Price: calcule P; os juros totais são 24·P − 40.000.",
+      "SAC: A = 40000/24; os juros vão de J₁ = 800 até J₂₄ = A·0,02, em PA.",
+      "A resposta é a diferença entre os dois totais."
+    ],
+    resposta: "≈ R$ 756,16",
+    resolucao: "Price: P = 40000 × 0,02(1,02)²⁴ / [(1,02)²⁴ − 1] ≈ 2.114,84; juros = 24 × 2.114,84 − 40.000 = 10.756,16. SAC: A = 1.666,67; J₂₄ = 33,33; juros = 24 × (800 + 33,33)/2 = 10.000,00. Diferença ≈ 756,16. O Price cobra mais porque amortiza menos no início, então o saldo devedor (sobre o qual incidem os juros) demora mais a cair." }
 ];
